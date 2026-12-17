@@ -1,0 +1,80 @@
+{
+  "ranking": [
+    {
+      "index": "TD",
+      "rank": 1,
+      "start_cet1_pct": 14.26,
+      "severe_trough_cet1_pct": 13.481,
+      "severe_headroom_bps": 248.123,
+      "housing_crash_trough_cet1_pct": 14.182,
+      "reverse_stress_bps": 199.648,
+      "worst_2008_10_quarter_bps": 119.323,
+      "reverse_multiple_of_own_2008_10_worst": 1.673
+    },
+    {
+      "index": "National Bank",
+      "rank": 2,
+      "start_cet1_pct": 13.51,
+      "severe_trough_cet1_pct": 13.139,
+      "severe_headroom_bps": 213.924,
+      "housing_crash_trough_cet1_pct": 13.51,
+      "reverse_stress_bps": 165.792,
+      "worst_2008_10_quarter_bps": 131.942,
+      "reverse_multiple_of_own_2008_10_worst": 1.257
+    },
+    {
+      "index": "CIBC",
+      "rank": 3,
+      "start_cet1_pct": 13.4,
+      "severe_trough_cet1_pct": 12.944,
+      "severe_headroom_bps": 194.407,
+      "housing_crash_trough_cet1_pct": 13.4,
+      "reverse_stress_bps": 168.868,
+      "worst_2008_10_quarter_bps": 140.29,
+      "reverse_multiple_of_own_2008_10_worst": 1.204
+    },
+    {
+      "index": "RBC",
+      "rank": 4,
+      "start_cet1_pct": 13.49,
+      "severe_trough_cet1_pct": 12.851,
+      "severe_headroom_bps": 185.054,
+      "housing_crash_trough_cet1_pct": 13.473,
+      "reverse_stress_bps": 204.53,
+      "worst_2008_10_quarter_bps": 139.142,
+      "reverse_multiple_of_own_2008_10_worst": 1.47
+    },
+    {
+      "index": "BNS",
+      "rank": 5,
+      "start_cet1_pct": 13.09,
+      "severe_trough_cet1_pct": 12.739,
+      "severe_headroom_bps": 173.882,
+      "housing_crash_trough_cet1_pct": 13.09,
+      "reverse_stress_bps": 169.151,
+      "worst_2008_10_quarter_bps": 85.672,
+      "reverse_multiple_of_own_2008_10_worst": 1.974
+    },
+    {
+      "index": "BMO",
+      "rank": 6,
+      "start_cet1_pct": 13.03,
+      "severe_trough_cet1_pct": 12.062,
+      "severe_headroom_bps": 106.239,
+      "housing_crash_trough_cet1_pct": 12.694,
+      "reverse_stress_bps": 157.711,
+      "worst_2008_10_quarter_bps": 117.862,
+      "reverse_multiple_of_own_2008_10_worst": 1.338
+    }
+  ],
+  "validation": {
+    "RBC PCL ratio, quarters compared": 88,
+    "RBC PCL ratio, correlation OSFI vs RBC-reported": 0.973,
+    "RBC PCL ratio, mean absolute gap (bps)": 3.0,
+    "RBC CET1 ratio FY2026Q4, OSFI BA return (%)": 13.26,
+    "RBC CET1 ratio FY2026Q4, RBC Pillar 3 (%)": 13.26,
+    "RBC RWA FY2026Q4, OSFI ($bn)": 792.2,
+    "RBC RWA FY2026Q4, RBC Pillar 3 ($bn)": 792.2
+  },
+  "start_quarter": "FY2026Q3"
+}
